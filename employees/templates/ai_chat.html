@@ -1,0 +1,8 @@
+<h2>AI Employee Assistant</h2>
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="prompt" placeholder="Ask your question">
+    <button type="submit">Ask AI</button>
+</form>
+<h3>AI Answer:</h3>
+<p>{{ answer }}</p> 
